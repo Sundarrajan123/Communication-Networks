@@ -8,7 +8,7 @@ A firewall is a network security system that monitors and controls incoming and 
   
  
 ## 2.Types of Firewalls Defined and Explained: 
- 
+
 ### What Are the Different Types of Firewalls? 
 
 <img width="816" height="399" alt="image" src="https://github.com/user-attachments/assets/7f3709ec-0922-4277-a605-0c55c05f04ef" />
